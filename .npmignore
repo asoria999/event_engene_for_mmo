@@ -1,0 +1,8 @@
+# Исходники
+src/
+
+# Конфиги
+tsconfig.json
+
+# Git
+.git/

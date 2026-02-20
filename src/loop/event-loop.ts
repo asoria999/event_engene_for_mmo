@@ -9,7 +9,7 @@ import { v4 } from "uuid";
  */
 export class EventLoop implements IEventLoop {
   public readonly loopId: string;
-  public tickId: string;
+  public tickId: string | undefined;
   private currentLoop: IEvent[] = [];
   private nextLoop: IEvent[] = [];
   private isRunning: boolean = false;
